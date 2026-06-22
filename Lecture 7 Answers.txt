@@ -1,0 +1,41 @@
+1. What is Power BI?
+   Power BI is a business intelligence and data visualization tool developed by Microsoft that helps users analyze data and create interactive reports and dashboards.
+
+2. How is data imported into Power BI for creating a dashboard?
+   Data is imported using the Get Data option, which supports sources such as Excel, SQL Server, SharePoint, APIs, and web pages.
+
+3. Explain the concept of data modeling in Power BI.
+   Data modeling involves creating relationships between tables, defining hierarchies, and organizing data structures for efficient reporting and analysis.
+
+4. What are the different visualization options available in Power BI?
+   Power BI offers bar charts, column charts, line charts, pie charts, maps, tables, matrices, cards, gauges, KPIs, slicers, and custom visuals.
+
+5. How can filters be applied to a Power BI dashboard?
+   Filters can be applied at the visual level, page level, report level, or through slicers to display specific data.
+
+6. Explain the process of creating calculated columns in Power BI.
+   Calculated columns are created using DAX formulas and are evaluated for each row in a table, with results stored in the data model.
+
+Example:
+
+```DAX id="p1f4g7"
+Profit = Sales[SalesAmount] - Sales[Cost]
+```
+
+7. What is the DAX language and how is it used in Power BI?
+   DAX (Data Analysis Expressions) is a formula language used to create measures, calculated columns, calculated tables, and advanced business calculations.
+
+8. Describe the use of drill-through in Power BI dashboards.
+   Drill-through allows users to navigate from summary data to a detailed report page filtered by the selected value for deeper analysis.
+
+9. What is the importance of data transformation in Power BI dashboard creation?
+   Data transformation cleans, formats, and prepares raw data, ensuring accurate reporting and better dashboard performance.
+
+10. How can report tooltips be utilized in Power BI dashboards?
+    Tooltips provide additional information when users hover over visuals, helping display detailed insights without cluttering the dashboard.
+
+11. Explain the concept of row-level security in Power BI.
+    Row-level security (RLS) restricts data access based on user roles, ensuring users only see the data they are authorized to view.
+
+12. What are the benefits of using Power BI for dashboard creation compared to other tools?
+    Power BI offers interactive visualizations, easy integration with Microsoft products, powerful data modeling, real-time reporting, scalability, and cost-effective business intelligence capabilities.
